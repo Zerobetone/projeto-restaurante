@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 10, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/CLIENTE/Desktop/projeto-restaurante/pages/index.js"],"sourcesContent":["function HomePage() {\r\n  return (\r\n    <div\r\n      style={{\r\n        fontFamily: \"Arial, sans-serif\",\r\n        padding: \"40px\",\r\n        textAlign: \"center\",\r\n      }}\r\n    >\r\n      <h1>🍴 Sistema Restaurante</h1>\r\n      <p>O seu projeto Next.js já está funcionando!</p>\r\n      <hr />\r\n      <p>Próximo passo: Começar a criar o layout do cardápio.</p>\r\n    </div>\r\n  );\r\n}\r\n\r\nexport default HomePage;\r\n"],"names":["HomePage","style","fontFamily","padding","textAlign"],"mappings":";;;;;;AAAA,SAASA;IACP,qBACE,qKAAC;QACCC,OAAO;YACLC,YAAY;YACZC,SAAS;YACTC,WAAW;QACb;;0BAEA,qKAAC;0BAAG;;;;;;0BACJ,qKAAC;0BAAE;;;;;;0BACH,qKAAC;;;;;0BACD,qKAAC;0BAAE;;;;;;;;;;;;AAGT;uCAEeJ"}}]
+}
